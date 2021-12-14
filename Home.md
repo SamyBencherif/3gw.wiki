@@ -54,4 +54,4 @@ Also this project is highly motivated by my own desire to create many small sket
 
 ## How
 
-Ok great ! You made it so far. I've written so much, and you've read so much. Good on you. Now for the topic of _How_ click on Tandem Plan in the sidebar to see how I am going to start my development plan of the Tandem Game and use that to motivate my changes to the existing template.
+Ok great ! You made it so far. I've written so much, and you've read so much. Good on you. Now for the topic of _How_ click on [Tandem Plan](#Tandem-Plan) in the sidebar to see how I am going to start my development plan of the Tandem Game and use that to motivate my changes to the existing template.
