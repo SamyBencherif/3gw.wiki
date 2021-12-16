@@ -49,6 +49,6 @@ Additionally, before I can start implementing edge features, I must revisit the 
 
 ***
 
-Finally, a map design for Tandem Game
+Finally, a map design for Tandem Game. This is a top view of what a 3d map could look like.
 
 ![A 2D map of 5 rooms connected via hallways](https://raw.githubusercontent.com/wiki/SamyBencherif/GameWorldsWorkshop-HackNC2021/images/map-concept.png)
