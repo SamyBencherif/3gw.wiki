@@ -1,5 +1,5 @@
-00 - [Home](Home)
+Ch 00 - [Home](Home)
 
-01 - [Tandem Plan](Tandem-Plan)
+Ch 01 - [Tandem Plan](Tandem-Plan)
 
-02 - [Revival](Revival)
+Ch 02 - [Revival](Revival)
