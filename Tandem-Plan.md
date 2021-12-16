@@ -51,3 +51,4 @@ Additionally, before I can start implementing edge features, I must revisit the 
 
 Finally, a map design for Tandem Game
 
+![A 2D map of 5 rooms connected via hallways](https://raw.githubusercontent.com/wiki/SamyBencherif/GameWorldsWorkshop-HackNC2021/images/map-concept.png)
