@@ -1,5 +1,5 @@
-Reading Order:
+00 - [Home](Home)
 
-* [Home](Home)
-* [Tandem Plan](Tandem-Plan)
-* [Revival](Revival)
+01 - [Tandem Plan](Tandem-Plan)
+
+02 - [Revival](Revival)
