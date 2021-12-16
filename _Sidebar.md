@@ -1,1 +1,5 @@
-This will be a sidebar
+Reading Order:
+
+Home
+Tandem Plan
+Revival
