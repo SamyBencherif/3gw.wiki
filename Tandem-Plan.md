@@ -1,4 +1,4 @@
-I am in a room. I can look around and walk around; the controls are familiar. There's a box. I can nudge it around by walking into it. I can also pick it up with an interact button. The box is textures and appears shiny. I can kind of throw the box by flicking the camera and releasing it. Physics feels good.
+I am in a room. I can look around and walk around; the controls are familiar. There's a box. I can nudge it around by walking into it. I can also pick it up with an interact button. The box is textured and appears shiny. I can kind of throw the box by flicking the camera and releasing it. Physics feels good.
 
 For the sake of simplicity Lighting is handled by emissive objects. A glowing pink cube radiates pink light filling the room. The game designer can be creative with different shapes and colors for emissive objects.
 
@@ -6,8 +6,45 @@ World geometry can be modified using the Three.js editor. The world can be built
 
 I walk up to a button and press my interact button 'E' while pointing at something and a message comes up.
 
-==================================================================================================================================
+***
 
-There we have a mixture of role-playing from inside a game and making some game-engine[^1] decisions. 
+Above we had a mixture of role-playing from inside the game and making some engine-level design decisions. From the first paragraph the following features are implied:
 
-[^1]: I call it a game engine, because that's what it technically is even though it is so light weight.
+* Dynamic non-player entities
+* Raycast target NPE
+* holding NPE mode
+* NPE holding mode preserve momentum
+* Support for basic textures and materials (present)
+
+The next paragraph is spoken directly as a design decision, in summary:
+
+* Marriage of emission and point light
+
+The following paragraph suggests a future feature that we will now omit. There is a mention of using a kit-bashing strategy to enhance the "build-from-primitives" lifestyle.
+
+* Supplement primitives collection (For example a doorway primitive would be super useful)
+
+Finally, the last paragraph is delivered in role-play form again. Summarized as:
+
+* Generalize interact actions
+
+***
+
+In the most succinct form, these are the edge features:
+
+* NPE-Dynamic
+* NPE-Raycast
+* NPE-Held
+* NPE-Momentum
+* Mesh-Materials
+* Light-Marriage
+* Primitive-Supplement
+* Interact-Generalize
+
+***
+
+Now that we have a basic idea which direction we want to go, there are some other tasks to complete. I will use 2 github projects to track development, one for the **Tandem Game** and one for the **Engine**. 
+
+Additionally, before I can start implementing edge features, I must revisit the existing demo and make a collection of bug and enhancements that need to be taken care of first. I also need to visit the code from an architectural perspective (i.e. how can I reorganize this so it's easier to expand ?). I will report on these topics in a page called **Revival**.
+
+(When I am done creating the materials the terms in bold face will instead be links to their associated resources)
