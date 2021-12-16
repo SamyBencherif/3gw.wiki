@@ -1,5 +1,5 @@
 Reading Order:
 
-* Home
-* Tandem Plan
-* Revival
+* [Home](Home)
+* [Tandem Plan](Tandem Plan)
+* [Revival](Revival)
