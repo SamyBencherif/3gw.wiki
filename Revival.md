@@ -36,7 +36,7 @@ I am not expecting to facilitate game logic at this time.
 
 The program continues by statically defining space for physics objects. Currently there is a limit of 40 objects, increasing this limit would impact small games as well. This can be improved by allocating based on a startup-time determined number of physics objects, based on the imported GLTF scene.
 
-There are arrays for meshes and decorators, but it is unclear. We should be able to understand from the code that we have a unified collection of game objects in a scene, and there are different types including Player, Non-Player Entity (Dynamic), Static, and Detector.
+There are arrays for meshes and detectors, but it is unclear. We should be able to understand from the code that we have a unified collection of game objects in a scene, and there are different types including Player, Non-Player Entity (Dynamic), Static, and Detector.
 
 The way we link up detectors to their actions is very rudimentary. I have the index of the object as it appears in the GLTF hard-coded into the program.
 
