@@ -5,7 +5,12 @@ These observations come from walking around the demo scene.
 * There is no distinction between air-influence and ground
 * Player cannot jump
 
+[Checklist](https://github.com/SamyBencherif/GameWorldsWorkshop-HackNC2021/issues/4)
+
 ### Enhancements
+
+[Checklist](https://github.com/SamyBencherif/GameWorldsWorkshop-HackNC2021/issues/5)
+
 * Build up the demo scene to include indoor and outdoor parts
 * Include textured objects & custom geometry
 
@@ -14,6 +19,8 @@ These observations come from walking around the demo scene.
 These observations come from reading through the codebase
 
 ### Coding
+
+[Checklist](https://github.com/SamyBencherif/GameWorldsWorkshop-HackNC2021/issues/6)
 
 The program starts by listing it's responsibilities. Here I will list the ones that would remain in my ideal conception of 3Gw.
 
