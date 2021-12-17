@@ -1,1 +1,1 @@
-This will be a continuation of the Tandem plan, moving away from the baseline topic of engine features, and moving towards the games own needs as far as plot, meaning, and design.
+This will be a continuation of the Tandem plan, moving away from the baseline topic of engine features, and moving towards the game's own needs as far as plot, meaning, and design.
