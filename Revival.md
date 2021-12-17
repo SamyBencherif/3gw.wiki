@@ -1,11 +1,12 @@
 These observations come from walking around the demo scene.
 
 ### Bugs
+
+[Checklist](https://github.com/SamyBencherif/GameWorldsWorkshop-HackNC2021/issues/4)
+
 * There was a mime-type error collecting three.min.js via a directly hosted version of repo
 * There is no distinction between air-influence and ground
 * Player cannot jump
-
-[Checklist](https://github.com/SamyBencherif/GameWorldsWorkshop-HackNC2021/issues/4)
 
 ### Enhancements
 
