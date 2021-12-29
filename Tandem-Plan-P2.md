@@ -11,13 +11,23 @@ Now that we have a solid idea of the form of the game within Game World's alread
 This experience will be a cheeky poem about sensation and perception. I will ask the player about themself. I will tell the player about themself. The purpose is "Did you enjoy it while it lasted? Because now it's gone." This game will also be a diary about pain, depression, and self-loathing laced in cryptic geometries and winding formless stories.
 
 1: [Red Cube, vertex pointing up, emissive] How do I hit the edges of your mind?
+
 3: [Orange spiraling extruded rectangle, emissive yellow] You truly love to explore. Which of these places is lost? Which is found?
+
 2: [Flat pink shape on ground resembles flamingo] You'll do anything for validation.
+
 5: [3 small gray square pyramids, faint overhead light] Oh cozy tiny places. Are you sure you want to leave?
+
 4: [Yellow half sphere on a stick, offset emissive pink] Game creator here. I figured I would speak to you candidly for this blurb. I wish I had made a better game.
+
 6: [Many self intersecting cyan square prisms along the wall] This doorway is broken... Where do you want to be anyway? Where are you right now, really?
+
 7: [small pink cube] You did it! You beat the game. 100 points for Gryffindor. Please do not continue to move anywhere.
+
 A: [series of 5 yellow spheres] Your ability to choose is what makes you human. Do you value your life?
+
 B: [orange, blue, yellow cylinders] You choose poorly. You might as well continue. Nothing can hurt you in this game.
+
 C: [green square pyramid, sphere, cube] Let's stay here together for a moment. Do you feel slightly less alone? That is what games are for isn't it? Not to be your friend, but to be your love letter from another mind passionate about shapes and interactions and computers. Maybe you're just bored. I think you should leave now.
+
 D: [yellow flat cylinder with two floating above] What do you prefer? Before or after? Your behind or your ahead? Let's make this truly interactive. Think of a moment from your past. Hold it. Cherish it, good or bad. Now think of the future. Weight them in your mind. Imagine them on a scale. Which do you prefer? Which way do you want to go?
