@@ -31,3 +31,5 @@ B: [orange, blue, yellow cylinders] You choose poorly. You might as well continu
 C: [green square pyramid, sphere, cube] Let's stay here together for a moment. Do you feel slightly less alone? That is what games are for isn't it? Not to be your friend, but to be your love letter from another mind passionate about shapes and interactions and computers. Maybe you're just bored. I think you should leave now.
 
 D: [yellow flat cylinder with two floating above] What do you prefer? Before or after? Your behind or your ahead? Let's make this truly interactive. Think of a moment from your past. Hold it. Cherish it, good or bad. Now think of the future. Weight them in your mind. Imagine them on a scale. Which do you prefer? Which way do you want to go?
+
+![A 3D render derived from the plan image above](https://raw.githubusercontent.com/wiki/SamyBencherif/GameWorldsWorkshop-HackNC2021/images/map-preview.png)
