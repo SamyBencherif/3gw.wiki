@@ -25,7 +25,7 @@ Example: Unity imposes a component-object based structure, because it helps you 
 These are the worst ! Not really, but they bother me the most. In some cases this is an example of a grand sacrifice in exchange for something grander, in other circumstances it was just the result of carelessness. My first example below is the example of the sacrifice; but it is frustrating because perhaps I only want to build to one platform and I only want basic rendering tools--why do I still have to make this sacrifice?? ((Enter Game Worlds Workshop, where the only platform is WebGL, and the programmer has access to both low-level and high-level rendering.)) The second example is carelessness, and this happens a lot with general population game engines. They (the three major free engines) created an editor, that editor has a windowing system, that windowing system does not behave with the rest of the OS, the main editor cannot be resized much smaller than 80% of the whole screen. That is the definition of _over-engineered_; the complex window system they are using makes things worse. Take a page from Blender's book !
 
 Example: Unity obscures access to low-level drawing operations, because it relies on a multi-platform abstract rendering pipeline
-Example: It can be difficult or impossible to have your code on one half of the scene and the game on the other half (Unity/Godot/Unreal)
+Example: It can be difficult or impossible to have your code on one half of your monitor and the game/editor on the other half (Unity/Godot/Unreal)
 
 3. Unintentional Design Impedance
 
