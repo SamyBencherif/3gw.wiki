@@ -1,0 +1,3 @@
+I've made a small update geared towards focusing the project in on pixel art and shadeless materials. From limitation comes beauty. I've also optimized my Blender profile for working on GLTF (just keymapped a two-button export). Now I am wanting to revisit my existing plans with my engine/pipeline changes.
+
+These new thoughts will be added to previous documents with the label of "AP" for _And Pixels_.
