@@ -4,6 +4,8 @@ Within this section I need to define the first Tandem game enough to give it at 
 
 I would like to make an improved version of an existing game that I made in Unity [FP Design Experiment](https://samybencherif.github.io/content/GAMES/2019-11-06_FP_DESIGN_EXP/project/index.html). The improved version will of course be made using Game Worlds Template and Three.js. I would like the improved version to be more focus and more of a game than a test world (although the base mechanic will be the same). Also in FP Exp handwriting did not count, so to speak. I did not mind if it was ugly and not fun because it was mostly a proof a concept. Here handwriting counts. It doesn't have to be a "real game" per se, but it must be at least worth of the label "interactive experience".
 
+(AP: I want the narrative zones to feature spoken audio... with subtitles as a secondary/accessibility element)
+
 Now that we have a solid idea of the form of the game within Game World's already limited scope, lets establish a pattern of meaning and purpose. I'll start this by establishing some sketch ideas of spaces and accompanying text, along with overarching meanings where available:
 
 ![Monochrome image of top-down geometry labeled with numbers at various locations](https://raw.githubusercontent.com/wiki/SamyBencherif/GameWorldsWorkshop-HackNC2021/images/map-labeled.png)
