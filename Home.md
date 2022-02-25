@@ -1,5 +1,7 @@
 # Welcome to Game Worlds Workshop
 
+[[ Warning. This page requires editing. Currently language is unclear and stilted. ]]
+
 Welcome to the Game Worlds Workshop (HackNC2021) wiki!
 
 ## What
